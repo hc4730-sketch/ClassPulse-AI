@@ -1,0 +1,36 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "localhost"
+
+[client]
+toolbarMode = "viewer"
+
+# Shared by classpulse_app.py and the legacy app.py (colours only; no behaviour change).
+# Light, quiet look in the style of macOS utilities: grey page, white controls, one blue accent.
+# System fonts: San Francisco on macOS, Segoe UI on Windows, with Chinese fallbacks.
+[theme]
+base = "light"
+primaryColor = "#0A64D6"
+backgroundColor = "#F5F5F7"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1D1D1F"
+borderColor = "#D9D9DE"
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif"
+baseFontSize = 16
+headingFontSizes = ["1.75rem", "1.25rem", "1.0625rem", "1rem", "1rem", "1rem"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+metricValueFontSize = "2.125rem"
+paddingTop = "2.5rem"
+blueColor = "#0A64D6"
+greenColor = "#1E7F3B"
+yellowColor = "#8A5A00"
+orangeColor = "#B35C00"
+redColor = "#C62828"
+grayTextColor = "#5E5E63"
+dataframeHeaderBackgroundColor = "#F5F5F7"
+chartCategoricalColors = ["#0A64D6", "#5E5E63", "#1E7F3B", "#B35C00", "#7A4CC2"]

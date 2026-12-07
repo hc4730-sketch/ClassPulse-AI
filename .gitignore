@@ -1,0 +1,38 @@
+# Virtual environment and model cache (large and re-creatable, see README)
+.venv/
+.model_cache/
+
+# Python / OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+
+# Secrets (none are used today; keep them out if any are added later)
+.env
+.env.*
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# Temporary outputs (run logs, scratch files)
+*.log
+outputs/tmp/
+
+# Build output (team zip)
+dist/
+
+# Launcher: built apps (machine-specific path inside), run state and logs
+launcher/*.app/
+launcher/run/
+launcher/logs/
+
+# Cross-process lock file of the data folder
+outputs/classpulse/.lock
+# Test browser for automated extension checks (Playwright Chromium)
+.playwright-browsers/
+
+# Windows host manifest written by install_host.py (contains a machine-specific path)
+extension/native_host/edu.classpulse.host.json
+
+# Local submissions, logs, and review records
+outputs/

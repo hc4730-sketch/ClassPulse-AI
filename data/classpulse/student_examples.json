@@ -1,0 +1,20 @@
+{
+  "note": "FICTIONAL example reflections offered in the Student view ('Try a fictional example'). Written for the demo; not part of dataset v1 or the pilot set, and not real student data.",
+  "examples": [
+    {
+      "example_id": "E1",
+      "topic_id": "T1",
+      "text": "I understood that a demo is not the same as being ready for daily use, but I am not sure what evidence would show that our team's attendance app is Operationally Viable. Would a two-week trial with one class be enough?"
+    },
+    {
+      "example_id": "E2",
+      "topic_id": "T2",
+      "text": "The list of adoption barriers was helpful. When I tried it on my part-time job, the biggest barrier seemed to be that nobody had time to learn a new system, but I am not sure whether that counts as a skills gap or an operational capability."
+    },
+    {
+      "example_id": "E3",
+      "topic_id": "T3",
+      "text": "I get why results are only shown for groups of five or more, but I am confused about quotes. Could a single quote still identify a student if the class is small?"
+    }
+  ]
+}

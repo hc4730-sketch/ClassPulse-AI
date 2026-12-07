@@ -1,0 +1,6 @@
+streamlit==1.66.0
+transformers==5.20.2
+torch==2.14.1
+sentencepiece==0.2.2
+protobuf==7.36.2
+pandas==3.0.6

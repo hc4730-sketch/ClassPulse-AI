@@ -1,0 +1,107 @@
+{
+  "context_version": "0.1-draft",
+  "course": {
+    "code": "MASY1-GC1800",
+    "title": "Emerging Technologies",
+    "term": "Fall 2026"
+  },
+  "source_note": "The class documents available (class doc/) are the Final Group Project brief and the team's project proposal; there is no weekly syllabus among them. The topics below are concepts taken from the project brief. Topic titles, descriptions and learning objectives are the team's draft summary, pending team confirmation. Only the entries under source_quotes are the brief's original wording.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "title": "Technology readiness and maturity",
+      "description": "Judging where a technology stands between a working demonstration and dependable, institution-wide use.",
+      "status": "Draft - pending team confirmation",
+      "source_quotes": [
+        {
+          "text": "Where is the underlying technology in its development and adoption lifecycle?",
+          "where": "Final Group Project brief (PDF), p. 4, section 8, under 'Technology Readiness'"
+        },
+        {
+          "text": "Technically Possible → Demonstrable → Operationally Viable → Institutionally Scalable",
+          "where": "Final Group Project brief (PDF), p. 5, 'Readiness Continuum'"
+        },
+        {
+          "text": "Teams should not assume that a successful demonstration establishes production readiness.",
+          "where": "Final Group Project brief (PDF), p. 4, section 7"
+        }
+      ],
+      "objectives": [
+        {
+          "objective_id": "T1-O1",
+          "text": "Place a technology on the Readiness Continuum (Technically Possible, Demonstrable, Operationally Viable, Institutionally Scalable) and justify the placement with evidence.",
+          "status": "Draft - pending team confirmation"
+        },
+        {
+          "objective_id": "T1-O2",
+          "text": "Distinguish a successful demonstration from operational viability and from institutional scalability.",
+          "status": "Draft - pending team confirmation"
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "title": "Adoption barriers and path to scale",
+      "description": "What an organization needs, and what can stop it, when moving a solution from prototype to pilot to broader adoption.",
+      "status": "Draft - pending team confirmation",
+      "source_quotes": [
+        {
+          "text": "What could prevent an organization from implementing the solution?",
+          "where": "Final Group Project brief (PDF), p. 4, section 8, under 'Adoption Barriers'"
+        },
+        {
+          "text": "What technology, data, integrations, skills, or operational capabilities would be required?",
+          "where": "Final Group Project brief (PDF), p. 4, section 8, under 'Infrastructure Requirements'"
+        },
+        {
+          "text": "What would need to happen to move from the prototype to a pilot and eventually to broader institutional adoption?",
+          "where": "Final Group Project brief (PDF), p. 4, section 8, under 'Path to Scale'"
+        }
+      ],
+      "objectives": [
+        {
+          "objective_id": "T2-O1",
+          "text": "Identify adoption barriers and infrastructure requirements (technology, data, integrations, skills, operational capabilities) for bringing a solution into an organization.",
+          "status": "Draft - pending team confirmation"
+        },
+        {
+          "objective_id": "T2-O2",
+          "text": "Outline the steps from prototype to pilot to broader institutional adoption.",
+          "status": "Draft - pending team confirmation"
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "title": "Responsible technology and governance",
+      "description": "Privacy, oversight, reliability and appropriate-use controls an AI solution needs before institutional deployment.",
+      "status": "Draft - pending team confirmation",
+      "source_quotes": [
+        {
+          "text": "The solution must explicitly address responsible implementation, including student disclosure, privacy, data minimization, aggregation, appropriate use, human oversight, FERPA-aware assumptions, bias and reliability, security, data retention, prohibited uses, and accountability.",
+          "where": "Final Group Project brief (PDF), p. 3, section 4, 'E. Governance and Human Oversight Layer'"
+        },
+        {
+          "text": "Faculty remain the final decision makers.",
+          "where": "Final Group Project brief (PDF), p. 3, section 4, 'E. Governance and Human Oversight Layer'"
+        },
+        {
+          "text": "What controls would need to exist before institutional deployment?",
+          "where": "Final Group Project brief (PDF), p. 4, section 8, under 'Governance Requirements'"
+        }
+      ],
+      "objectives": [
+        {
+          "objective_id": "T3-O1",
+          "text": "Identify the privacy, security, bias/reliability and human-oversight risks of an AI solution and the controls needed before institutional deployment.",
+          "status": "Draft - pending team confirmation"
+        },
+        {
+          "objective_id": "T3-O2",
+          "text": "Explain why faculty remain the final decision makers and which uses are prohibited (for example grading, ranking or surveillance of students).",
+          "status": "Draft - pending team confirmation"
+        }
+      ]
+    }
+  ]
+}
